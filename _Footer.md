@@ -1,0 +1,3 @@
+<div align="center">
+  <sub>Licensed under <a href="https://github.com/LUCKYVN-NETWORK/Antarctic/blob/main/LICENSE.md">GPL-3.0 / MIT</a> &bull; Built on the shoulders of <a href="https://papermc.io/">PaperMC</a>, <a href="https://www.spigotmc.org/">SpigotMC</a>, <a href="https://github.com/SpaceWalkerRS/alternate-current">Alternate Current</a>, <a href="https://github.com/nopjmp/Dionysus">Dionysus</a>, <a href="https://github.com/pufferfish-gg/Pufferfish">Pufferfish</a>, <a href="https://github.com/Winds-Studio/Leaf">Leaf</a>, and <a href="https://github.com/2LStudios-MC/FlamePaper">FlamePaper</a>.</sub>
+</div>
