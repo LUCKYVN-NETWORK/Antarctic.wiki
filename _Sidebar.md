@@ -1,6 +1,7 @@
 ### &#10052;&#65039; Antarctic Wiki
 
 - [**Home**](Home)
+- [**JVM Tuning**](JVM-Tuning)
 - [**Optimizations** *(23)*](Optimizations)
 - [**Gameplay** *(9)*](Gameplay)
 - [**Fixes &amp; Security** *(5)*](Fixes-and-Security)

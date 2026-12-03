@@ -35,6 +35,7 @@
 | `[fixes.*]` | [**Fixes &amp; Security**](Fixes-and-Security) | **5** | Native Log4j protection, Books toggle, Map decorations cap, Piston duplication, MC-301114 CombatTracker leak fix |
 | `[concurrency.*]` &amp; `[network.*]` | [**Concurrency &amp; Network**](Concurrency-and-Network) | **3** | Java 21 virtual threads, Experimental async playerdata saving, Deflate compression level |
 | `[misc.*]` | [**Misc**](Misc) | **5** | Rebrand, Privacy redaction, Disable world data saving, 5s `/tps` display, Username &amp; skull validation |
+| Runtime | [**JVM Tuning**](JVM-Tuning) | &mdash; | Amazon Corretto 21, Generational ZGC flags, heap/off-heap sizing, Skyblock reference |
 | All Defaults | [**Full Default `antarctic.toml`**](Full-Default-Config) | **45** | Complete copy-pasteable default `antarctic.toml` |
 
 ---
